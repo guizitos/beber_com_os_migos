@@ -123,4 +123,4 @@ Projeto criado para estudo, prática de Flutter e diversão entre amigos 🍻�
 ## Demonstração
 
 Você pode assistir a uma demonstração do aplicativo no YouTube:  
-[Link do vídeo](https://youtu.be/k8nqJ3JRpME)
+[Link do vídeo](https://youtu.be/YkPpvrfeo-A)
