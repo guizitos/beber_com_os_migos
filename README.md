@@ -29,20 +29,35 @@ A aplicação possui telas bem definidas, controle de estado do jogo e component
 
 lib/
 ├── main.dart
+
 ├── models/
+
 │ └── carta.dart
+
 ├── providers/
+
 │ └── game_controller.dart
+
 ├── screens/
+
 │ ├── splash_screen.dart
+
 │ ├── home_screen.dart
+
 │ └── play_screen.dart
+
 ├── services/
+
 │ └── data_repository.dart
+
 ├── theme.dart
+
 └── widgets/
+
 ├── game_card.dart
+
 ├── filters.dart
+
 └── radial_background.dart
 
 ---
